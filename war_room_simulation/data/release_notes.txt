@@ -1,0 +1,8 @@
+Feature Change: "One-Click Checkout V2"
+Description: PurpleMerit is rolling out a new payment flow that bypasses the traditional cart review screen to accelerate conversions. 
+Launch Window: Phased rollout over the last 14 days, currently at 50% audience.
+
+Known Risks:
+- Users might unintentionally purchase items due to the reduced friction.
+- Potential integration glitches with Legacy Payment Gateway C, which hasn't been fully deprecated.
+- Increased customer support expected during the transition phase as users adjust to the new UI.

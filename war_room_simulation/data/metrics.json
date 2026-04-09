@@ -1,0 +1,17 @@
+[
+  {"day": -14, "dau": 101000, "activation_conversion_pct": 45.2, "crash_rate_per_10k": 10.1, "api_latency_p95_ms": 120, "payment_success_rate_pct": 99.1, "support_ticket_volume": 490},
+  {"day": -13, "dau": 102500, "activation_conversion_pct": 45.5, "crash_rate_per_10k": 9.8, "api_latency_p95_ms": 118, "payment_success_rate_pct": 99.2, "support_ticket_volume": 510},
+  {"day": -12, "dau": 100800, "activation_conversion_pct": 45.1, "crash_rate_per_10k": 10.5, "api_latency_p95_ms": 125, "payment_success_rate_pct": 99.0, "support_ticket_volume": 505},
+  {"day": -11, "dau": 105000, "activation_conversion_pct": 46.0, "crash_rate_per_10k": 11.0, "api_latency_p95_ms": 122, "payment_success_rate_pct": 98.9, "support_ticket_volume": 520},
+  {"day": -10, "dau": 104200, "activation_conversion_pct": 46.5, "crash_rate_per_10k": 10.2, "api_latency_p95_ms": 130, "payment_success_rate_pct": 99.1, "support_ticket_volume": 495},
+  {"day": -9, "dau": 106000, "activation_conversion_pct": 48.0, "crash_rate_per_10k": 12.5, "api_latency_p95_ms": 150, "payment_success_rate_pct": 98.5, "support_ticket_volume": 600},
+  {"day": -8, "dau": 108000, "activation_conversion_pct": 50.1, "crash_rate_per_10k": 15.0, "api_latency_p95_ms": 180, "payment_success_rate_pct": 97.8, "support_ticket_volume": 750},
+  {"day": -7, "dau": 110000, "activation_conversion_pct": 52.5, "crash_rate_per_10k": 18.2, "api_latency_p95_ms": 210, "payment_success_rate_pct": 96.5, "support_ticket_volume": 900},
+  {"day": -6, "dau": 112500, "activation_conversion_pct": 54.0, "crash_rate_per_10k": 22.1, "api_latency_p95_ms": 250, "payment_success_rate_pct": 95.0, "support_ticket_volume": 1100},
+  {"day": -5, "dau": 111000, "activation_conversion_pct": 55.2, "crash_rate_per_10k": 30.5, "api_latency_p95_ms": 320, "payment_success_rate_pct": 94.2, "support_ticket_volume": 1300},
+  {"day": -4, "dau": 109500, "activation_conversion_pct": 54.8, "crash_rate_per_10k": 38.0, "api_latency_p95_ms": 400, "payment_success_rate_pct": 93.0, "support_ticket_volume": 1550},
+  {"day": -3, "dau": 105000, "activation_conversion_pct": 53.0, "crash_rate_per_10k": 45.5, "api_latency_p95_ms": 480, "payment_success_rate_pct": 91.5, "support_ticket_volume": 1800},
+  {"day": -2, "dau": 102000, "activation_conversion_pct": 52.5, "crash_rate_per_10k": 40.2, "api_latency_p95_ms": 420, "payment_success_rate_pct": 92.5, "support_ticket_volume": 1650},
+  {"day": -1, "dau": 100500, "activation_conversion_pct": 51.0, "crash_rate_per_10k": 35.0, "api_latency_p95_ms": 380, "payment_success_rate_pct": 94.0, "support_ticket_volume": 1500},
+  {"day": 0, "dau": 99000, "activation_conversion_pct": 50.5, "crash_rate_per_10k": 32.5, "api_latency_p95_ms": 350, "payment_success_rate_pct": 94.5, "support_ticket_volume": 1450}
+]
